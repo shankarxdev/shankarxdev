@@ -17,7 +17,7 @@
 
   <br/>
   <!--START_SECTION:daily_weather-->
-  <sub>🌤️ <strong>Toronto, Canada</strong> · 4.9°C · Wind 18 km/h · Updated Dec 05, 4:00 p.m. EST</sub>
+  <sub>🌤️ <strong>Toronto, Canada</strong> · 5.3°C · Wind 13 km/h · Updated Dec 06, 3:59 p.m. EST</sub>
 <!--END_SECTION:daily_weather-->
 </div>
 
